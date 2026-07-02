@@ -1,0 +1,56 @@
+# ---------------------------------------------------------------------------
+# Dependencias de Node / JavaScript
+# ---------------------------------------------------------------------------
+node_modules/
+.pnp
+.pnp.js
+
+# ---------------------------------------------------------------------------
+# Carpetas de Compilación y Servidor de Expo (Metro/Bundler)
+# ---------------------------------------------------------------------------
+.expo/
+.expo-shared/
+web-build/
+dist/
+
+# ---------------------------------------------------------------------------
+# Archivos de Configuración Local y Secretos (API Keys, etc.)
+# ---------------------------------------------------------------------------
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ---------------------------------------------------------------------------
+# Carpetas Generadas por Compilaciones Nativas (EAS Build / Prebuild)
+# ---------------------------------------------------------------------------
+android/
+ios/
+
+# ---------------------------------------------------------------------------
+# Logs de Errores y Herramientas de Empaquetado
+# ---------------------------------------------------------------------------
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# ---------------------------------------------------------------------------
+# Archivos del Sistema Operativo
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints
+
+# ---------------------------------------------------------------------------
+# Configuraciones de Editores de Código (Opcional, pero recomendado)
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
